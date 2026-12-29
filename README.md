@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Planagram is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://getplanagram.com/
+Planagram is an AI‑powered social media scheduling platform based in McLean, Virginia. It helps small businesses and agencies plan, create, and automatically post content across up to 13 social networks, offering features like AI‑generated captions, hashtag suggestions, content calendars, and analytics to boost engagement and streamline workflow.
+
+**Areas:** Company · Social Media · Scheduler · AI · Marketing
+
+## Planagram on APIs.io
+
+Everything profiled for Planagram is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getplanagram-com/](https://apis.io/providers/getplanagram-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Planagram API](https://apis.io/apis/getplanagram-com/planagram-api/) — API for Planagram social media scheduling platform, as documented in the developer guide.
+- [Planagram API](https://apis.io/apis/getplanagram-com/getplanagram-com-api/) — Planagram API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetWellKnownOauthAuthorizationServerResponse](https://apis.io/schemas/getplanagram-com/getplanagram-com-get-well-known-oauth-authorization-server-response/)
+- [PostMcpRequest](https://apis.io/schemas/getplanagram-com/getplanagram-com-post-mcp-request/)
+- [PostOauthRegisterRequest](https://apis.io/schemas/getplanagram-com/getplanagram-com-post-oauth-register-request/)
+- [PostOauthRegisterResponse](https://apis.io/schemas/getplanagram-com/getplanagram-com-post-oauth-register-response/)
+- [PostOauthTokenRequest](https://apis.io/schemas/getplanagram-com/getplanagram-com-post-oauth-token-request/)
+- [PostOauthTokenResponse](https://apis.io/schemas/getplanagram-com/getplanagram-com-post-oauth-token-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getplanagram Com Context](https://apis.io/jsonld/getplanagram-com/getplanagram-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Planagram API Rules](https://apis.io/rules/getplanagram-com/getplanagram-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Planagram Domain Security](https://apis.io/security/getplanagram-com/getplanagram-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Planagram Plans Pricing](https://apis.io/plans/getplanagram-com/getplanagram-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://getplanagram.com/)
+- [Documentation](https://getplanagram.com/docs/grok)
+- [Getting started](https://getplanagram.com/docs/claude)
+- [Pricing](https://getplanagram.com/pricing)
+- [Sign up](https://getplanagram.com/register?returnTo=%2Fdashboard&lang=en)
+- [Changelog](https://getplanagram.com/changelog)
+- [Blog](https://getplanagram.com/blog)
+- [Terms of service](https://getplanagram.com/terms)
+- [Privacy policy](https://getplanagram.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 51.0** — developing · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 57.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 29.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 36.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 18.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getplanagram-com/](https://apis.io/providers/getplanagram-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Planagram: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getplanagram-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
